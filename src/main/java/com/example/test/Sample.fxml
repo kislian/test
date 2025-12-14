@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.*?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="700.0" style="-fx-background-color: #2E3348;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.test.SampleController">
+   <children>
+      <AnchorPane layoutY="108.0" prefHeight="300.0" prefWidth="700.0" style="-fx-background-color: #fafafa;">
+         <children>
+            <TextField fx:id="loginField" layoutX="195.0" layoutY="103.0" promptText="Логин" style="-fx-background-color: fafafa; -fx-border-color: silver; -fx-background-radius: 10 px;">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </TextField>
+            <PasswordField fx:id="passwordField" layoutX="196.0" layoutY="150.0" promptText="Пароль" style="-fx-background-color: fafafa;">
+               <font>
+                  <Font size="17.0" />
+               </font>
+            </PasswordField>
+            <Label layoutX="182.0" layoutY="26.0" text="Авторизация" textAlignment="CENTER" textFill="#9e9999">
+               <font>
+                  <Font name="Courier New Bold Italic" size="42.0" />
+               </font>
+            </Label>
+            <Button fx:id="autSigInButton" layoutX="255.0" layoutY="234.0" mnemonicParsing="false" prefHeight="21.0" prefWidth="124.0" style="-fx-background-color: #f39c63; -fx-border-radius: 10 px;" text="Войти" textAlignment="CENTER" textFill="#f7f7f7">
+               <font>
+                  <Font name="Arial" size="22.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <Label layoutX="256.0" layoutY="28.0" text="itProger" textFill="WHITE">
+         <font>
+            <Font name="Lucida Bright" size="54.0" />
+         </font>
+      </Label>
+      <Button fx:id="loginSignUpButton" layoutX="492.0" layoutY="28.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="192.0" style="-fx-background-color: #f39c63;" text="Зарегистрироваться" textFill="#f7f7f7">
+         <font>
+            <Font name="Arial" size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
