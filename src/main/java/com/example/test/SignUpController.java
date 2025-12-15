@@ -60,7 +60,7 @@ public class SignUpController {
 		//пока не дописана
 		String gender = "";
 		//передаём параметры методу signUpUser класса DatabaseHandle  переменную dbHandler типа DatabaseHandler
-		dbHandler.signUpUser(firstName, lastName, userName, password, location, gender);
+		dbHandler.signUpUser(new User(firstName, lastName, userName, password, location, gender));
 	}
 
 }
